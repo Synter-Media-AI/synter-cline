@@ -1,0 +1,8 @@
+{
+  "name": "@synter/cline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Synter for Cline: hosted MCP server, Cline plugin, rules, and 33 paid-media Agent Skills.",
+  "license": "MIT",
+  "repository": "https://github.com/Synter-Media-AI/synter-cline"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "synter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cline plugin bundling Synter's hosted MCP server (30+ ad platforms, GA4, Search Console, PostHog, Mixpanel, CRMs) and 33 paid-media skills.",
+  "cline": {
+    "plugins": [
+      {
+        "paths": [
+          "./index.ts"
+        ],
+        "capabilities": [
+          "mcp",
+          "skills"
+        ]
+      }
+    ]
+  }
+}
